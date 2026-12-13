@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outlook-graph-otp-reader"
+version = "1.0.0"
+description = "Zero-dependency Python CLI and library to read Outlook/Hotmail OTP verification codes via OAuth2 Refresh Token and Microsoft Graph API."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["outlook", "hotmail", "microsoft-graph", "oauth2", "otp", "email"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/yanstu/outlook-graph-otp-reader"
+Documentation = "https://shop.coolhs.com/blog/outlook-hotmail-oauth2-graph-api-guide"
+
+[project.scripts]
+outlook-otp = "outlook_otp:main"
+
+[tool.setuptools]
+py-modules = ["outlook_otp"]
